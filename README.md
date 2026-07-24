@@ -31,6 +31,7 @@ The goal: Becoming an **AI/ML Developer** who builds intelligent applications th
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Seaborn-5A9BD4?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=38BDF8&height=3&section=header" width="100%">
