@@ -2,7 +2,7 @@
 
 # Hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"> I'm Dhruv
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=AI%2FML+Enthusiast;Building+with+Python;Always+Learning)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=26\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=700\&lines=AI%2FML+Enthusiast;Building+with+Python;Always+Learning)](https://git.io/typing-svg)
 
 </div>
 
@@ -28,6 +28,7 @@ The goal: Becoming an **AI/ML Developer** who builds intelligent applications th
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
 <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
@@ -40,8 +41,6 @@ The goal: Becoming an **AI/ML Developer** who builds intelligent applications th
 
 # 🌐 Socials
 
-<a href="mailto:dhruv.121207@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="50"/></a>&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/dhruv-25774b381/"><img src="https://skillicons.dev/icons?i=linkedin" height="50"/></a>&nbsp;&nbsp;
-<a href="https://www.kaggle.com/silverine"><img src="https://cdn.simpleicons.org/kaggle/20BEFF" height="50"/></a>
+<a href="mailto:dhruv.121207@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="50"/></a>   <a href="https://www.linkedin.com/in/dhruv-25774b381/"><img src="https://skillicons.dev/icons?i=linkedin" height="50"/></a>   <a href="https://www.kaggle.com/silverine"><img src="https://cdn.simpleicons.org/kaggle/20BEFF" height="50"/></a>
 
 </div>
