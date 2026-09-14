@@ -41,6 +41,6 @@ The goal: Becoming an **AI/ML Developer** who builds intelligent applications th
 
 # 🌐 Socials
 
-<a href="mailto:dhruv.121207@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="50"/></a>   <a href="https://www.linkedin.com/in/dhruv-25774b381/"><img src="https://skillicons.dev/icons?i=linkedin" height="50"/></a>   <a href="https://www.kaggle.com/silverine"><img src="https://cdn.simpleicons.org/kaggle/20BEFF" height="50"/></a>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=dhruv.121207@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="50"/></a></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/dhruv-25774b381/"><img src="https://skillicons.dev/icons?i=linkedin" height="50"/></a>   <a href="https://www.kaggle.com/silverine"><img src="https://cdn.simpleicons.org/kaggle/20BEFF" height="50"/></a>
 
 </div>
